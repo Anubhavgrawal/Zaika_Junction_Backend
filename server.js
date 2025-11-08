@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 3000;
 
 // middlewares
 app.use(express.json());
-app.use(cors()); // to acccess backend from frontend
+app.use(cors({ origin: "*" })); // to acccess backend from frontend
 
 // ..db connection 
 connectDB();
