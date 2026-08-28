@@ -6,6 +6,7 @@ import userRouter from "./routes/userRoutes.js";
 import 'dotenv/config.js';
 import cartRouter from "./routes/cartRoute.js";
 import orderRouter from "./routes/orderRoute.js";
+import aiRouter from "./routes/aiRoute.js";
 // import dotenv from 'dotenv';
 
 
@@ -26,6 +27,7 @@ app.use("/images",express.static("uploads"));
 app.use("/api/user",userRouter);
 app.use("/api/cart",cartRouter);
 app.use("/api/order",orderRouter);
+app.use("/api/ai", aiRouter);
 
 app.get("/", (req, res) => {
   res.status(200).send("Hello World!");
